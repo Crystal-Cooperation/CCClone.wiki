@@ -1,4 +1,4 @@
-# Critical Conquest Wiki  
+# CClone Wiki  
 
 再現状況は以下の通りです。
 
